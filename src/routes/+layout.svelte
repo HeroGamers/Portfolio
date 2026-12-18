@@ -4,7 +4,6 @@
 	import '../app.postcss';
 	import '../app.scss';
 	import Header from '#lib/components/Header.svelte';
-	import Footer from '#lib/components/Footer.svelte';
 
 	import '@fontsource/roboto';
 	import '@fontsource-variable/open-sans';
@@ -54,7 +53,5 @@
 			<!-- <slot /> -->
 			{@render children()}
 		</main>
-
-		<Footer />
 	</div>
 </div>
